@@ -80,7 +80,7 @@
 </div>  
   
 
-<br/>  
+<!-- <br/>  
 
 
 ## Github Stats  
@@ -92,7 +92,7 @@
 ## Recent Blog Posts  
   
 
-<br/>  
+<br/>   -->
 
   
 
